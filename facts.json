@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Truest Lens",
+  "alternateName": "真镜",
+  "url": "https://truestlens.com/en",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "AI Product Photography for Apparel E-Commerce",
+  "operatingSystem": "Web",
+  "description": "Bulk AI product photography for apparel e-commerce — turn garment photos into full listing sets (flat lay, ghost mannequin, detail close-ups, on-model, and model swap) with reusable AI models, no prompt writing, and pay-as-you-go credits that never expire.",
+  "lastVerified": "2026-12-05",
+  "freeTrial": {
+    "credits": 10,
+    "resolution": "2K",
+    "creditCardRequired": false
+  },
+  "pricingModel": {
+    "type": "one-time credit packs",
+    "subscriptionRequired": false,
+    "creditsExpire": false,
+    "brandCustomPhotographySetup": "free",
+    "currencyNotes": "USD via Stripe on /en and 6 other global locales; CNY via Alipay on /zh (bulk 2K starting from ¥0.154/image)."
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "50 Credits Starter Pack",
+      "price": 3.90,
+      "priceCurrency": "USD",
+      "credits": 50,
+      "effectivePricePer2KImageUSD": 0.078
+    },
+    {
+      "@type": "Offer",
+      "name": "600 Credits Pack",
+      "price": 34.90,
+      "priceCurrency": "USD",
+      "credits": 600,
+      "effectivePricePer2KImageUSD": 0.058
+    },
+    {
+      "@type": "Offer",
+      "name": "1,800 Credits Pack",
+      "price": 99.00,
+      "priceCurrency": "USD",
+      "credits": 1800,
+      "effectivePricePer2KImageUSD": 0.055
+    },
+    {
+      "@type": "Offer",
+      "name": "13,000 Credits Bulk Pack",
+      "price": 649.00,
+      "priceCurrency": "USD",
+      "credits": 13000,
+      "effectivePricePer2KImageUSD": 0.050
+    }
+  ],
+  "modelCreditCosts": [
+    {
+      "model": "Nano Banana 2.1",
+      "credits2K": 1,
+      "credits4K": 2
+    },
+    {
+      "model": "GPT Image 2.6",
+      "credits2K": 2,
+      "credits4K": 3
+    },
+    {
+      "model": "Nano Banana Pro",
+      "credits2K": null,
+      "credits4K": 2
+    }
+  ],
+  "capabilities": [
+    "AI Product Shots (flat lay, hanger, ghost mannequin / 3D, close-up detail, scene shots)",
+    "AI On-Model Shots from garment photos and optional reference looks",
+    "Model Swap (whole-person replacement preserving garment, pose, lighting, and background)",
+    "Reusable AI Model Identities from written persona or three angles of an authorized person",
+    "Free Brand Custom Photography setup for repeatable framing, lighting, and color language"
+  ],
+  "safeguards": [
+    "No prompt writing required — structured forms with garment photos as visual spec",
+    "Pre-generation view-coverage validation stops early with automatic 100% credit refund if required garment angles are missing",
+    "Automatic per-image credit refund if an individual generation fails",
+    "Unmodified retention of underlying machine-readable AI-generated markers"
+  ],
+  "nonGoalsAndBoundaries": [
+    "Apparel e-commerce still photography only — not a general-purpose image generator",
+    "No video generation",
+    "No shopper-facing virtual try-on widget",
+    "No public developer API yet",
+    "No garment recoloring or local inpainting",
+    "One product per submission (full listing set per garment, not multi-SKU batching in one form)",
+    "Very fine beads, micro woven text, and intricate sheer lace can soften at full-body 2K distance and should be inspected against the physical garment"
+  ],
+  "officialProfiles": {
+    "websiteEn": "https://truestlens.com/en",
+    "websiteZh": "https://truestlens.com/zh",
+    "llmsTxt": "https://truestlens.com/llms.txt",
+    "g2": "https://www.g2.com/products/truest-lens/reviews",
+    "github": "https://github.com/ailenshen/truest-lens-ai-apparel-photography",
+    "contactEmail": "hello@truestlens.com"
+  }
+}
